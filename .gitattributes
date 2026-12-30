@@ -1,0 +1,3 @@
+repository.json text eol=lf
+packs/*.zip binary
+previews/*.png binary

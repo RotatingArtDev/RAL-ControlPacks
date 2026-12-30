@@ -5,18 +5,15 @@ echo "  RAL 控件包仓库 - 自动更新脚本"
 echo "========================================"
 echo ""
 
+set -e
 cd "$(dirname "$0")"
 
-echo "[1/3] 生成 repository.json..."
+echo "[1/3] 生成 repository.json 和缩略图..."
 python3 generate_repository.py
-if [ $? -ne 0 ]; then
-    echo "错误: 生成失败！"
-    exit 1
-fi
 
 echo ""
 echo "[2/3] 添加到 Git..."
-git add .
+git add -A -- packs previews repository.json
 
 echo ""
 echo "[3/3] 提交并推送..."

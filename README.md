@@ -8,14 +8,6 @@
 
 RotatingArt Launcher 官方控件包仓库，提供预设的虚拟控件布局配置。
 
-## 📦 可用控件包
-
-| 控件包 | 描述 | 模式 |
-|--------|------|------|
-| **键盘+鼠标模式** | WASD移动 + 触控板瞄准 + 鼠标按键操作 | 键盘/鼠标 |
-| **手柄模式** | Xbox 手柄布局：双摇杆 + ABXY + 方向键 + 肩键 | Gamepad |
-
-
 
 ## 📥 如何使用
 
@@ -31,11 +23,10 @@ RotatingArt Launcher 官方控件包仓库，提供预设的虚拟控件布局�
 RAL-ControlPacks/
 ├── README.md                          # 说明文档
 ├── repository.json                    # 仓库索引
+├── previews                           # 预览图片
 └── packs/
-    ├── keyboard-terraria/
-    │   └── keyboard-terraria.ralpack  # 键盘+鼠标模式
-    └── gamepad-terraria/
-        └── gamepad-terraria.ralpack   # 手柄模式
+    ├── keyboard-terraria.zip          # 控件包
+    └── gamepad-terraria.zip           # 控件包
 ```
 
 ## 📋 控件包格式
@@ -43,7 +34,7 @@ RAL-ControlPacks/
 ### repository.json
 仓库索引文件，包含所有可用控件包的元数据。
 
-### .ralpack 文件
+### 控件包文件
 ZIP 格式的控件包，包含：
 - `manifest.json` - 控件包元数据
 - `layout.json` - 控件布局配置
@@ -54,12 +45,10 @@ ZIP 格式的控件包，包含：
 
 ### 创建新控件包
 
-1. 在 RotatingArt Launcher 中创建并编辑控件布局
-2. 导出布局为 JSON 文件
-3. 创建 `manifest.json` 描述文件
-4. 打包为 `.ralpack` 文件
-5. 更新 `repository.json` 索引
-6. 提交 PR
+1. 在 RotatingArt Launcher 中创建并编辑控件布局与信息
+2. 导出控件包
+3. 使用脚本更新 `repository.json` 索引
+4. 提交 PR
 
 ## 📄 License
 
@@ -70,4 +59,3 @@ MIT License
 <p align="center">
   Made with ❤️ by <a href="https://github.com/RotatingArtDev">RotatingArtDev</a>
 </p>
-
